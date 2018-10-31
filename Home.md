@@ -1,10 +1,10 @@
 ### Useful links
 
-* **All List of Pages**
+* **[List of Pages](https://github.com/mohit-sentieo/react-website/wiki/List-of-Pages-with-Urls)**
 
 
 
-* **Backend Architecture**
+* **[Backend Arch](https://github.com/mohit-sentieo/react-website/wiki/Backend-Architecture)**
 
 
 
