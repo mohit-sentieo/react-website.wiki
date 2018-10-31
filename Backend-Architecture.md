@@ -1,11 +1,11 @@
 ## Tech Stack
-We will be running multiple NodeJS Servers behind a Load Balancer. Each NodeJS server can be deployed using Docker and the ECS service or using Kubenetes
+We will be running multiple NodeJS Servers behind a Load Balancer. Each NodeJS server can be deployed using Docker and the ECS service or using Kubernetes
 
 ## Application Structure
 
 The application will have the following structural components:-
 
-1. Middlewares - The middlewares will intercept the request and response and do some of utility tasks such as checking access, logging requests etc.
+1. Middleware - The middle-wares will intercept the request and response and do some of utility tasks such as checking access, logging requests etc.
 
 2. Data Layer - The service will not connect to any database. This will be implemented as a stateless module which will take parameters and returns promises for data. This will also be easy to mock, making the testing of apis easier.
 
@@ -19,5 +19,11 @@ The application will have the following structural components:-
 
 
 ## Server Side Rendering Architecture
+
+The server side rendering system works on two things
+
+1. React's renderToString function - renderToString converts the component into an html string
+
+2. React Router - Router selects the component which will finally get rendered with the data.
 
 
