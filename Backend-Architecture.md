@@ -15,9 +15,9 @@ The application will have the following structural components:-
 
 5. Renderer - The renderers job is to take the final context data from the business layer and render the html from react components. It also manages passing data from server to client so that react can run properly on the client. The renderer is currently synchronous which means it renders everything while blocking the process. It needs to be moved to React's new renderToStreamNode API.
 
-
-
-
+[[https://github.com/mohit-sentieo/react-website/blob/master/docs/arch.png]]
 
 
 ## Server Side Rendering Architecture
+
+
